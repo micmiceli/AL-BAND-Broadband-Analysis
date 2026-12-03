@@ -1,0 +1,12 @@
+# Fallback only. The supported path is conda: `conda env create -f environment.yml`.
+# The geospatial stack (GDAL, PROJ, GEOS) does not install reliably through pip;mthis file exists so the dependency surface is legible without conda.
+
+# Direct imports only. Transitive dependencies are resolved by pip.
+
+geopandas~=1.1
+pandas~=3.0
+numpy~=2.4
+pyogrio~=0.13
+shapely~=2.1
+pyproj~=3.7
+openpyxl~=3.1
